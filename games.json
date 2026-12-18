@@ -1,3 +1,4 @@
+
 {
   "games": [
     {
@@ -6,8 +7,9 @@
       "description": "An open-world police game.",
       "version": "1.0.0",
       "cover": "https://raw.githubusercontent.com/12107dev/ryvantor-catalog/main/covers/police-city.jpg",
-      "downloadUrl": "https://github.com/12107dev/ryvantor-games/releases/download/police-city-v1.0.0/PoliceCity-1.0.0.zip",
+      "downloadUrl": "https://github.com/12107dev/ryvantor-games/releases/download/untagged-82afdf3dbce9fe97de02/PoliceLifeCity.zip",
       "executable": "PoliceCity.exe",
+      "sha256": "bdf533f1bce79f760ef23db7638da3173d0c542a69e891bb22d2fbb6a02420f7",
       "featured": true,
       "addedAt": "2026-12-18"
     }
